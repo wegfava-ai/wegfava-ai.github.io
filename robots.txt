@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://wegfava.com.br/sitemap.xml
