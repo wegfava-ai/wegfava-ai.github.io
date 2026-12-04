@@ -4,566 +4,651 @@
     "number": 1,
     "year": "2026",
     "citation": "DE BARROS RODRIGUES, DALITY KEFFELEN; LEEUWERIK, MANUEL; BRANKOVICS, BALÁZS et al. Environmental Circulation of Aspergillus fumigatus With Reduced Susceptibility to Agricultural Triazole in Brazil: Clonal Dissemination of Potentially Resistant Genotypes. MYCOSES (BERLIN. INTERNET).  v.69, p.1 - 11, 2026.",
-    "doi": "10.1111/myc.70179"
+    "doi": "10.1111/myc.70179",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 2,
     "year": "2026",
     "citation": "COELHO, S. S.; AMORIM, B. C.; RAMOS, J. V.; FAVA, WELLINGTON SANTOS et al. Epistatic Interactions Among Inflammasome Gene Variants Are Associated with Reduced Risk of Paracoccidioidomycosis. J INFECT DIS.  vjiag46, p.1, 2026.",
-    "doi": "10.1093/infdis/jiag465"
+    "doi": "10.1093/infdis/jiag465",
+    "verification_source": "https://pubmed.ncbi.nlm.nih.gov/42715385/",
+    "doi_status": "confirmed"
   },
   {
     "category": "Artigo",
     "number": 3,
     "year": "2026",
     "citation": "DE SÁ ANDRADE, GABRIEL; DE FIGUEIREDO CHAVES, ROZZANNA ESTHER CAVALCANTI REIS; DE OLIVEIRA COUTO, ALANE AYANA VIEIRA et al. Genetic analysis reveals urban matrix permeability to Nasutitermes corniger (Isoptera: Termitidae), a native termite species and pest in the Neotropical region. Urban Ecosystems.  v.29, p.49, 2026.",
-    "doi": "10.1007/s11252-025-01896-z"
+    "doi": "10.1007/s11252-025-01896-z",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 4,
     "year": "2026",
     "citation": "COELHO, S. S.; FAVA, W. S. et al. Genetic background and immune response in paracoccidioidomycosis: A systematic review and meta-analysis of single nucleotide variants. PLoS Neglected Tropical Diseases.  v.20, p.e0014110, 2026.",
-    "doi": null
+    "doi": "10.1371/journal.pntd.0014110",
+    "verification_source": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014110",
+    "doi_status": "confirmed"
   },
   {
     "category": "Artigo",
     "number": 5,
     "year": "2026",
     "citation": "CHAVES, R. E. C. R. F.; ANDRADE, G. G. S.; FAVA, WELLINGTON SANTOS et al. Influence of the Urban Matrix on Termite Genetic Diversity and Functional Connectivity among Atlantic Forest Fragments. Journal of Insect Conservation.  v.30, p.1 - 13, 2026.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Artigo",
     "number": 6,
     "year": "2026",
     "citation": "ERIE) VENTURINI, JAMES; FERNANDEZ, NORMA BEATRIZ; DE MACEDO, PRISCILA MARQUES; FAVA, WELLINGTON SANTOS et al. Paracoccidioidomycosis in the 21st century: Challenges and milestones. PLoS Neglected Tropical Diseases.  v.20, p.e0013819, 2026.",
-    "doi": "10.1371/journal.pntd.0013819"
+    "doi": "10.1371/journal.pntd.0013819",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 7,
     "year": "2026",
     "citation": "DASILVA, DANIELLE G; LEMKE, PEDRO AL; PAREDES, RANDOLPHE S; FAVA, WELLINGTON S et al. Urine detection of antigens among symptomatic people living with HIV (PLWH) in Mato Grosso do Sul, Brazil: A comparative study of EIA and Lateral Flow Assay. MEDICAL MYCOLOGY (OXFORD. ONLINE). v.myag08, p.1, 2026.",
-    "doi": "10.1093/mmy/myag088"
+    "doi": "10.1093/mmy/myag088",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 8,
     "year": "2025",
     "citation": "PAULINO, L. M.; LEAL, V. N. C.; SANTIAGO, W. M. S.; FAVA, WELLINGTON SANTOS et al. A NLRP3 variant protects against severe COVID-19: an unexpected contribution of inflammasome genetics in SARS-CoV-2 infection. International Journal of Immunogenetics.  v.e70021, p.1, 2025",
-    "doi": null
+    "doi": "10.1111/iji.70021",
+    "verification_source": "https://onlinelibrary.wiley.com/doi/10.1111/iji.70021",
+    "doi_status": "confirmed"
   },
   {
     "category": "Artigo",
     "number": 9,
     "year": "2025",
     "citation": "SAAD, B.A. A.; OLIVEIRA, C. T. F.; FAVA, WELLINGTON SANTOS et al. Fatal Aspergillus tubingensis Infection in an H3N2 Influenza Case in Brazil. MYCOPATHOLOGIA (DORDRECHT. ONLINE).  v.190, p.70, 2025.",
-    "doi": "10.1007/s11046-025-00983-1"
+    "doi": "10.1007/s11046-025-00983-1",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 10,
     "year": "2025",
     "citation": "GASPAROTO, A. L. D. B.; GRAEFF, S. V.; SANTIAGO, W. M. S.; FAVA, WELLINGTON SANTOS et al. Mapping the viral battlefield: SARS-CoV-2 infection dynamics among healthcare workers in Brazil. Human Resources for Health.  v.23, p.1 - 13, 2025.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Artigo",
     "number": 11,
     "year": "2024",
     "citation": "MELHEM, M. S. C.; LEITE JUNIOR, D. P.; TAKAHASHI, J. F. P.; FAVA, W. S. et al. Antifungal Resistance in Cryptococcal Infections. Pathogens. v.13, p.128, 2024.",
-    "doi": null
+    "doi": "10.3390/pathogens13020128",
+    "verification_source": "https://pubmed.ncbi.nlm.nih.gov/38392866/",
+    "doi_status": "confirmed"
   },
   {
     "category": "Artigo",
     "number": 12,
     "year": "2024",
     "citation": "LEMOS, M. S. C.; HIGA JUNIOR, M. G.; PANIAGO, A. M. M.; FAVA, WELLINGTON SANTOS et al. Aspergillus in the Indoor Air of Critical Areas of a Tertiary Hospital in Brazil. JOURNAL OF FUNGI.  v.10, p.538 - 549, 2024.",
-    "doi": "10.3390/jof10080538"
+    "doi": "10.3390/jof10080538",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 13,
     "year": "2024",
     "citation": "GONÇALVES, D. L. D. R.; CHANG, M. R.; NOBREGA, G. D.; FAVA, W. S. et al. Hospital sewage in Brazil: a reservoir of multidrug-resistant carbapenemase-producing Enterobacteriaceae. BRAZILIAN JOURNAL OF BIOLOGY (ONLINE).  v.84, p.e277750, 2024.",
-    "doi": "10.1590/1519-6984.277750"
+    "doi": "10.1590/1519-6984.277750",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 14,
     "year": "2024",
     "citation": "NOGUEIRA, MICAELLA LIMA; FAVA, WELLINGTON SANTOS et al. Medicinal Species of The Genus Croton (Euphorbiaceae): a Worldwide View on the Dynamics and Evolution of Scientific Production. RGSA (ANPAD). v.18, p.e04476, 2024.",
-    "doi": "10.24857/rgsa.v18n4-006"
+    "doi": "10.24857/rgsa.v18n4-006",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 15,
     "year": "2024",
     "citation": "SANTOS, A. P.; AMORIM, B. C.; SILVA, D. G.; FAVA, WELLINGTON SANTOS et al. Performance of the IMMY ® sona Aspergillus lateral flow assay for the detection of galactomannan in tracheal aspirate samples from Brazilian patients with COVID-19-associated pulmonary aspergillosis: Cross-sectional and systematic review of literature. MYCOSES (BERLIN. INTERNET).  v.67, p.e13789, 2024.",
-    "doi": "10.1111/myc.13789"
+    "doi": "10.1111/myc.13789",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 16,
     "year": "2023",
     "citation": "CAMARA, P. E. A. S.; CARVALHO-SILVA, M.; VALENTE, D. V.; FAVA, WELLINGTON SANTOS et al. Revisiting the bipolarity of Roaldia revoluta (Mitt.) P.E.A.S. Camara & Carv.-Silva (Bryophyta, Pylaisiaceae). Antarctic Science.  , p.1 - 11, 2023.",
-    "doi": "10.1017/S0954102023000044"
+    "doi": "10.1017/S0954102023000044",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 17,
     "year": "2022",
     "citation": "BARROS, JOÃO HENRIQUE S.; AYRES, FÁBIO MARTINS; CHAMBÓ, EMERSON DECHECHI; FAVA, WELLINGTON SANTOS et al. Aboveground carbon stock in phytophysiognomies of the Southeast Pantanal, Brazil. Brazilian Journal of Botany.  v.45, p.755 - 762, 2022.",
-    "doi": "10.1007/s40415-022-00808-1"
+    "doi": "10.1007/s40415-022-00808-1",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 18,
     "year": "2022",
     "citation": "BARROS, J. H. S.; AYRES, F. M.; MORAES, P. M. et al. Changes in vegetation cover and carbon stock in central South America: an analysis using field data and remote sensing. JOURNAL OF HYPERSPECTRAL REMOTE SENSING. v.12, p.138, 2022.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Artigo",
     "number": 19,
     "year": "2022",
     "citation": "GIOVANETTI, MARTA; SLAVOV, SVETOSLAV NANEV; FONSECA, VAGNER; FAVA, WELLINGTON SANTOS et al. Genomic epidemiology of the SARS-CoV-2 epidemic in Brazil. Nature Microbiology.  v.7, p.1 - 11, 2022.",
-    "doi": "10.1038/s41564-022-01191-z"
+    "doi": "10.1038/s41564-022-01191-z",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 20,
     "year": "2022",
     "citation": "CAVALCANTE, THALITTA MENDES; GUBERT, VANESSA TEREZINHA; LIMA, CAROLINA DE DEUS; FAVA, WELLINGTON SANTOS et al. Late peripheral facial paralysis after COVID-19: a rapid systematic review and two case reports. JOURNAL OF VENOMOUS ANIMALS AND TOXINS INCLUDING TROPICAL DISEASES.  v.28, p.1 - 13, 2022.",
-    "doi": "10.1590/1678-9199-jvatitd-2022-0020"
+    "doi": "10.1590/1678-9199-jvatitd-2022-0020",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 21,
     "year": "2021",
     "citation": "SKOWRONSKI, LEANDRO; DE MORAES, PAULA MARTIN; DE MORAES, MARIO LUIZ TEIXEIRA; FAVA, WELLINGTON SANTOS et al. Supervised learning algorithms in the classification of plant populations with different degrees of kinship. Brazilian Journal of Botany.  v.44, p.1 - 9, 2021.",
-    "doi": "10.1007/s40415-021-00703-1"
+    "doi": "10.1007/s40415-021-00703-1",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 22,
     "year": "2020",
     "citation": "FAVA, WELLINGTON SANTOS; COSTA, P. C. et al. Ecological niche modelling and genetic analyses reveal lack of geographic differentiation of Leptolobium dasycarpum (Leguminosae, Papilionoideae) across the Brazilian savannah. FLORA.  , p.151566, 2020.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Artigo",
     "number": 23,
     "year": "2020",
     "citation": "COSTA, REGINALDO B.; DE MORAES, PAULA MARTIN; SKOWRONSKI, LEANDRO; FAVA, WELLINGTON SANTOS et al. Genetic diversity and population structure of Croton urucurana Baill. (Euphorbiaceae) in Central Brazil by ISSR markers. Brazilian Journal of Botany.  v.43, p.831 - 838, 2020.",
-    "doi": "10.1007/s40415-020-00657-w"
+    "doi": "10.1007/s40415-020-00657-w",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 24,
     "year": "2019",
     "citation": "FAVA, WELLINGTON SANTOS; GOMES, VANESSA G. NÓBREGA et al. Cross-amplification of microsatellite loci in the cacti species from Brazilian Chaco. MOLECULAR BIOLOGY REPORTS.  v.47, p.1535 - 1542, 2019.",
-    "doi": "10.1007/s11033-019-05064-3"
+    "doi": "10.1007/s11033-019-05064-3",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 25,
     "year": "2019",
     "citation": "FAVA, W.S.; Cunha, N.L.; LORENZ, A. P. Reproductive phenology of Leptolobium dasycarpum and L. elegans across the Brazilian savanna based on herbarium records. FLORA.  v.255, p.34 - 41, 2019.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Artigo",
     "number": 26,
     "year": "2018",
     "citation": "GOMES, V. G. N.; FAVA, W. S.; SOUZA, P. R. et al. An Illustrated Field Guide as a Tool for Conservation of Cacti Species in the Brazilian Chaco. Cactus and Succulent Journal. v.90, p.201 - 202, 2018.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Artigo",
     "number": 27,
     "year": "2017",
     "citation": "FAVA, WELLINGTON SANTOS; GOMES, VANESSA GABRIELLENOBREGA. Back-to-bud strategy in Nymphaea amazonum (Nymphaeaceae): A protogynous macrophyte of the Pantanal wetlands. AQUATIC BOTANY.  v.140, p.1 - 3, 2017.",
-    "doi": "10.1016/j.aquabot.2017.04.001"
+    "doi": "10.1016/j.aquabot.2017.04.001",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 28,
     "year": "2016",
     "citation": "FAVA, W. S.; PAGGI, G. M.; ZANELLA, C. M. et al. Development and characterization of microsatellite markers for Echinopsis rhodotricha and cross-amplification in other species of Cactaceae. BIOCHEMICAL SYSTEMATICS AND ECOLOGY.  v.66, p.19 - 23, 2016.",
-    "doi": "10.1016/j.bse.2016.02.008"
+    "doi": "10.1016/j.bse.2016.02.008",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 29,
     "year": "2014",
     "citation": "FAVA, W. S.; BUENO, M. L.; Damasceno Junior, G. A. et al. Structure of arboreal and herbaceous strata in a neotropical seasonally flooded monodominant savanna of Tabebuia aurea. BRAZILIAN JOURNAL OF BIOLOGY.  v.74, p.325 - 337, 2014.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Artigo",
     "number": 30,
     "year": "2013",
     "citation": "BOAS, JAQUELINE CABRAL VILAS; FAVA, WELLINGTON SANTOS et al. Two sympatric Byrsonima species (Malpighiaceae) differ in phenological and reproductive patterns. FLORA.  v.208, p.360 - 369, 2013.",
-    "doi": "10.1016/j.flora.2013.05.003"
+    "doi": "10.1016/j.flora.2013.05.003",
+    "doi_status": "pending"
   },
   {
     "category": "Artigo",
     "number": 31,
     "year": "2011",
     "citation": "FAVA, W. S.; COVRE, W. S.; SIGRIST, M. R.. Attalea phalerata and Bactris glaucescens (Arecaceae, Arecoideae): Phenology and pollination ecology in the Pantanal, Brazil. FLORA.  v.206, p.575 - 584, 2011.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Artigo",
     "number": 32,
     "year": "2007",
     "citation": "OLIVEIRA, M. I. B.; POLIDO, C. A.; Costa, Leila Carvalho; FAVA, W. S. et al. Sistema reprodutivo e polinização de Byrsonima intermedia A. Juss. (Malpighiaceae) em Mato Grosso do Sul. Revista Brasileira de Biociências. v.5, p.756 - 758, 2007.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Livro",
     "number": 1,
     "year": "2014",
     "citation": "FAVA, W. S.; ZUCCA, C. F.; DELATORRE, M. et al. Ecologia do Pantanal: curso de campo, 2012, ed.1. Campo Grande: Editora UFMS, 2014, v.1., p.387.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Capítulo",
     "number": 1,
     "year": "2026",
     "citation": "MELHEM, M. S. C.; OLIVEIRA, L.; FAVA, W. S. et al. Histoplasmose In: Tratado de Infectologia, ed.7. São Paulo: Atheneu, 2026, v.1, p. 1-1.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Capítulo",
     "number": 2,
     "year": "2024",
     "citation": "MORENO, P. R.; FAVA, WELLINGTON SANTOS et al. USO DE EVIDÊNCIAS EM PROTOCOLOS E PLANEJAMENTO OPERACIONAL CONTRA COVID-19 NO BRASIL: SUMÁRIO DE RESUMOS In: Coletânea de respostas rápidas turma 2 [livro eletrônico] : programa educacional em vigilância em saúde no enfrentamento da COVID-19 e de outras doenças virais VigiEpidemia, ed.1. Campo Grande: Fiocruz Pantanal, 2024, v.2, p. 209 - 219.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Capítulo",
     "number": 3,
     "year": "2021",
     "citation": "FAVA, W. S.; GODOY, F. M. R. et al. Diversidade genética e padrões filogeográficos de plantas do Chaco In: Chaco: caracterização, riqueza, diversidade, recursos e interações, ed.1. Campo Grande: UFMS, 2021, p. 222 - 248.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Capítulo",
     "number": 4,
     "year": "2014",
     "citation": "FAVA, W. S.. Resposta de visitantes florais à manipulação da simetria de inflorescências de Aspilia latissima (Asteraceae) In: Ecologia do Pantanal: curso de campo, 2012, ed.1. Campo Grande: Editora UFMS, 2014, v.1, p. 371 - 379.",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Resumo em anais",
     "number": 1,
     "year": "2025",
     "citation": "COELHO, S. S.; FAVA, WELLINGTON SANTOS et al. INTERAÇÕES EPISTÁTICAS ENTRE GENES DO INFLAMASSOMA NA PARACOCCIDIOIDOMICOSE In: VI Congresso de Genética do Centro-Oeste, 2025, Campo Grande/MS. Anais do VI Congresso de Genética do Centro-Oeste.. Even3, 2025, v.1,",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Resumo em anais",
     "number": 2,
     "year": "2009",
     "citation": "FAVA, W. S.; SIGRIST, M. R.; Covre, W.S.. Fenologia reprodutiva das palmeiras Acuri e Tucum no Pantanal Sul-Mato-Grossense In: IX Congresso de Ecologia do Brasil, 2009, São Lourenço/MG. Anais do IX Congresso de Ecologia do Brasil. 2009,",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Resumo em anais",
     "number": 3,
     "year": "2008",
     "citation": "FAVA, W. S.; SIGRIST, M. R.. Pollination and breeding system of Campomanesia pubescens (DC.) O. Berg (Myrtaceae) in a cerrado area, Mato Grosso do Sul, Brazil In: XX International Congress on Sexual Plant Reproduction, 2008, Brasilia/DF. Documentos XX International Congress on Sexual Plant Reproduction. 2008,",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Resumo em anais",
     "number": 4,
     "year": "2007",
     "citation": "FAVA W. S.; SIGRIST, M. R.. Bauhinia variegata L. (Leguminosae: Caesalpinioideae): Polinização e reprodução. In: 58 Congresso Nacional de Botânica, 2007, São Paulo. 58 Congresso Nacional de Botânica. São Paulo: Sociedade Botânica do Brasil, 2007,",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Resumo expandido",
     "number": 1,
     "year": "2008",
     "citation": "SELEME, E. P.; SALOMAO, A. K. D.; BUENO, M. L.; FAVA, W. S. et al. Estudo Florístico e Fitossociológico em Capões no Pantanal de Miranda, Mato Grosso do Sul. In: IX Simpósio Nacional de Cerrados e Il Simpósio Internacional Savanas Tropicais, 2008, Brasília. IX Simpósio Nacional de Cerrados e Il Simpósio Internacional Savanas Tropicais, 2008, Brasília.. Brasília: Embrapa Cerrados, 2008,",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Resumo expandido",
     "number": 2,
     "year": "2008",
     "citation": "FAVA, W. S.; BUENO, M. L.; PONTARA, V. et al. Fitossociologia do estrato herbáceo de uma área de Carandazal no Pantanal de Miranda, MS, Brasil. In: IX Simpósio Nacional de Cerrados e Il Simpósio Internacional Savanas Tropicais, 2008, Brasília. IX Simpósio Nacional de Cerrados e Il Simpósio Internacional Savanas Tropicais. Brasília: Embrapa Cerrados, 2008,",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Resumo expandido",
     "number": 3,
     "year": "2008",
     "citation": "SALOMAO, A. K. D.; SELEME, E. P.; PONTARA, V.; FAVA, W. S. et al. Fitossociologia e florística de um trecho da Mata Ciliar do rio Miranda, Miranda, MS, Brasil. In: IX Simpósio Nacional de Cerrados e Il Simpósio Internacional Savanas Tropicais, 2008, Brasília. IX Simpósio Nacional de Cerrados e II Simpósio Internacional Savanas Tropicais. Brasília: Embrapa Cerrados, 2008,",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Resumo expandido",
     "number": 4,
     "year": "2006",
     "citation": "OLIVEIRA, M. I. B.; SIGRIST, M. R.; FAVA, W. S.. Apis mellifera é polinizador da leguminosa Dipteryx alata? In: 57º Congresso Nacional de Botânica, 2006, Gramado - RS. Resumos do 57º Congresso Nacional de Botânica. 2006,",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 1,
     "year": "2025",
     "citation": "COELHO, S. S.; FAVA, WELLINGTON SANTOS et al. Contribuição do inflamassoma NLRP1 na resistência à paracoccidioidomicose, 2025. (Simpósio,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 2,
     "year": "2025",
     "citation": "CAMPOS, C. A. P; TARARAM, C. A.; LEVY, L. O.; FAVA, WELLINGTON SANTOS et al. Isolation and detection of azole resistance amongst the Aspergillus section Fumigati from air samples collected in Argentina and Uruguay, 2025. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 3,
     "year": "2025",
     "citation": "CAMPOS, C. A. P; TARARAM, C. A.; LEVY, L. O.; FAVA, WELLINGTON SANTOS et al. New mutations confer resistance to azoles among environmental isolates of Aspergillus fumigatus in Brazil, 2025. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 4,
     "year": "2024",
     "citation": "COELHO, S. S.; FAVA, WELLINGTON SANTOS et al. CONTRIBUTION OF INFLAMMASOME GENE POLYMORPHISMS TO SUSCEPTIBILITY AND RESISTANCE IN PARACOCCIDIOIDOMYCOSIS, 2024. (Conferência ou palestra,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 5,
     "year": "2023",
     "citation": "LEMOS, M. S. C.; HIGA JUNIOR, M. G.; PANIAGO, A. M. M.; FAVA, W. S. et al. Aspergillus spp. RESISTENTES A ANTIFUNGICOS AZÓLICOS NO AR INTERNO DE UM HOSPITAL TERCIÁRIO DE ENSINO DE CAMPO GRANDE-MS, 2023. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 6,
     "year": "2023",
     "citation": "SAAD, B.A.A.; OLIVEIRA, C. T. F.; VOLPE CHAVES, C. E.; FAVA, WELLINGTON SANTOS et al. ASPERGILOSE PULMONAR INVASIVA ASSOCIADA A INFLUENZA: RELATO DE CASO, 2023. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 7,
     "year": "2023",
     "citation": "DORNELES, F. S.; RODRIGUES, D. K. B.; CANDIDO, M. F. F.; FAVA, WELLINGTON SANTOS et al. CARACTERIZAÇÃO MOLECULAR E PERFIL DE SENSIBILIDADE DE Aspergillus EM SOLO DO PANTANAL SUL-MATO-GROSSENSE, 2023. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 8,
     "year": "2023",
     "citation": "SANTOS, A. P.; SILVA, D. G.; RODRIGUES, D. K. B.; FAVA, WELLINGTON SANTOS et al. DESEMPENHO DO IMMY® SONA Aspergillus LATERAL FLOW ASSAY PARA DETECCAO DE GALACTOMANANA EM AMOSTRAS DE ASPIRADO TRAQUEAL DE PACIENTES COM ASPERGILOSE ASSOCIADA À COVID-19 (CAPA), 2023. (Congresso,Apresentacao de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 9,
     "year": "2023",
     "citation": "LEMOS, M. S. C.; HIGA JUNIOR, M. G.; PANIAGO, A. M. M.; FAVA, WELLINGTON SANTOS et al. DIVERSIDADE DE Aspergillus spp. TRANSPORTADOS PELO AR EM AMBIENTE HOSPITALAR DE ALTO RISCO EM CAMPO GRANDE, MS, BRASIL, 2023. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 10,
     "year": "2023",
     "citation": "ALVES, H. M. G.; SANTOS, A. P.; DORNELES, F. S.; FAVA, WELLINGTON SANTOS et al. EPIDEMIOLOGIA MOLECULAR DAS ESPÉCIES FÚNGICAS ISOLADAS DE PACIENTES COM HIV/AIDS E IMUNOSSUPRESSÃO GRAVE EM MATO GROSSO DO SUL, 2023. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 11,
     "year": "2023",
     "citation": "ALVES, H. M. G.; DORNELES, F. S.; RODRIGUES, D. K. B.; FAVA, WELLINGTON SANTOS et al IMPLEMENTAÇÃO DE MICOTECA NO LABORATORIO DE DOENÇAS INFECCIOSAS E PARASITÁRIAS FACULDADE DE MEDICINA UFMS: RELATO DE EXPERIÊNCIA, 2023. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 12,
     "year": "2023",
     "citation": "BRITO, E. C.A.; FAVA, WELLINGTON SANTOS et al. RELATO DE EXPERIÊNCIA: IMPLANTAÇÃO DO LABORATORIO DE CAMPANHA PARA DIAGNOSTICO DA COVID-19 — REDE VIRUS MCTI NA UFMS, 2023. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 13,
     "year": "2023",
     "citation": "COELHO, S. S.; ALMEIDA, A. M.; VENTURINI, J. et al. RELATO DE EXPERIÊNCIA: IMPLEMENTAÇÃO DE MÉTODO DE BIOLOGIA MOLECULAR PARA O DIAGNÓSTICOS DE INFECÇÕES FÚNGICAS, 2023. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 14,
     "year": "2023",
     "citation": "ALMEIDA, A. M.; COELHO, S. S.; BANDEIRA, L. M.; FAVA, WELLINGTON SANTOS et al. VIGILANCIA GENOMICA DO SARS-COV-2 EM MATO GROSSO DO SUL: PERSPECTIVAS COLABORATIVAS ENTRE A UNIVERSIDADE E OS SERVIÇOS DE SAUDE PUBLICA, 2023. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 15,
     "year": "2019",
     "citation": "FAVA,W.S.. Microssatélites em estudos ecológicos, 2019. (Conferência ou palestra, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 16,
     "year": "2018",
     "citation": "COSTA, P. C.; Lorenz Lemke, A.P.; FURINI, P. R. et al. Filogeografia de Ficus citrifolia Mill. (Moraceae), uma figueira hemiepifita Neotropical, 2018. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 17,
     "year": "2018",
     "citation": "CAMARA, P. E. A. S.; FAVA, W. S.; AMORIM, E. T. et al. Revisiting the bipolarity of Hypnum revolutum (Mitt.) Lindb. (Pylaisiaceae, Bryophyta), 2018. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 18,
     "year": "2017",
     "citation": "FAVA,W.S.. Construção de bibliotecas enriquecidas em microssatélites, 2017. (Conferência ou palestra,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 19,
     "year": "2017",
     "citation": "FAVA,W.S.. Diversidade genética no Mato Grosso do Sul: fatores geradores de variabilidade em plantas, 2017. (Conferência ou palestra, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 20,
     "year": "2017",
     "citation": "FAVA, W. S.. Estudos de caso em coevolução, 2017. (Conferência ou palestra, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 21,
     "year": "2017",
     "citation": "FAVA, W. S.. Novidades no estudo da Origem da Vida, 2017. (Conferência ou palestra,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 22,
     "year": "2017",
     "citation": "BERGAMO, L. M.; FAVA, W. S.; Sartori, A.L.B. et al. Phenological responses to climatic changes based on biological collections: a case study with Riedeliella graciliflora Harms., 2017. (Simpósio,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 23,
     "year": "2016",
     "citation": "FAVA, W. S.. Cactos do Mato Grosso do Sul: genética de populações como subsídio para a conservação, 2016. (Conferência ou palestra, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 24,
     "year": "2016",
     "citation": "FAVA, W. S.. Ill Workshop do projeto 'Evolução e dispersão de espécies antárticas bipolares de briófitas e liquens', 2016. (Conferência ou palestra, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 25,
     "year": "2013",
     "citation": "Souza, C dos S de; Lopes, PMSL; FAVA, W. S.; BORINE, T. L. B. M. et al. Analysis of the evolutionary history of Leptolobium elegans Vogel (Leguminosae, Papilionoideae) by integrating genetic, environmental and morphological data, 2013. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 26,
     "year": "2013",
     "citation": "Lopes, PMSL; Costa, LMS; FAVA, W. S.; Lorenz Lemke, A.P. et al. Spatiotemporal patterns of genetic variability distribution in the legume tree Leptolobium dasycarpum, 2013. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 27,
     "year": "2012",
     "citation": "FAVA, W. S.; Maruyama, PK. Do all dishes seem the same? Assessing the pollen-anther visibility to bees, 2012. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 28,
     "year": "2012",
     "citation": "Borine, TLBM; Lopes, PMSL; Souza, C dos S de et al. Estrutura filogeografica de Leptolobium elegans Vogel (Leguminosae - Papilionoideae), 2012. (Congresso,Apresentacao de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 29,
     "year": "2012",
     "citation": "FAVA, W. S.; Macedo, MLR; Lorenz Lemke, A.P.. Phylogeographic structure of Leptolobium dasycarpum (Leguminosae, Papilionoideae) in the Brazilian Cerrado, 2012. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 30,
     "year": "2009",
     "citation": "FAVA,W.S.; SIGRIST, M. R.; Covre, W.S.. Fenologia reprodutiva das palmeiras acuri e tucum no Pantanal sul-mato-grossense, 2009. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 31,
     "year": "2008",
     "citation": "FAVA W. S.; SIGRIST, M. R.. Pollination and breeding system of Campomanesia pubescens (DC.) O. Berg (Myrtaceae) in a cerrado area, Mato Grosso do Sul, Brazil, 2008. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 32,
     "year": "2007",
     "citation": "FAVA, W. S.; SIGRIST, M. R.. Bauhinia variegata L. (Leguminosae: Caesalpinioideae): polinização e reprodução, 2007. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 33,
     "year": "2007",
     "citation": "FAVA, W. S.; SIGRIST, M. R.. Polinização e reprodução de duas espécies sincronopatricas de Campomanesia (Myrtaceae) em remanescente de cerrado de Mato Grosso do Sul, 2007 (Outra,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 34,
     "year": "2006",
     "citation": "OLIVEIRA, M. |. B.; SIGRIST, M. R.; FAVA, W. S.. Apis mellifera é polinizador da leguminosa Dipteryx alata?, 2006. (Congresso,Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Apresentação / palestra",
     "number": 35,
     "year": "2006",
     "citation": "OLIVEIRA, M. |. B.; POLIDO, C. A.; CLEMENTE, L. P.; FAVA, W. S. et al. Sistema reprodutivo e polinização de Byrsonima intermedia A. Juss. (Malpighiaceae) em Mato Grosso do Sul, Brasil., 2006. (Congresso, Apresentação de Trabalho)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   },
   {
     "category": "Protocolo",
     "number": 1,
     "year": "2026",
     "citation": "FAVA, WELLINGTON SANTOS; VENTURINI, J.. CTAB-Based Protocol for Genomic DNA Extraction from Fungal and Bacterial Samples. Protocolo. Berkeley, Califórnia:Protocols.io, 2026. (Outra produção bibliográfica)",
-    "doi": null
+    "doi": null,
+    "doi_status": "not_recorded"
   }
 ]
